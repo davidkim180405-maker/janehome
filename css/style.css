@@ -368,6 +368,14 @@ p{margin:0;}
 .spot-list span:last-child{
   font-size:11.5px;color:var(--muted-soft);letter-spacing:.04em;
 }
+.spot-partner{
+  margin:22px 0 0;
+  padding:18px 0 0;
+  font-size:13px;line-height:1.85;color:var(--muted);
+  letter-spacing:-0.01em;
+}
+.spot-partner strong{color:var(--ink);font-weight:600;}
+.spot-partner em{font-style:normal;color:var(--accent-deep);}
 .spotlight-visual{margin:0;display:grid;grid-template-columns:repeat(2,1fr);gap:14px 12px;align-items:start;}
 .spot-figure{margin:0;}
 .spot-btn img{aspect-ratio:4/5;}
