@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="대표 프로필 사진 자리">
+  <rect width="200" height="200" fill="#EDEEE9"/>
+  <circle cx="100" cy="82" r="30" fill="#C7CEC5"/>
+  <path d="M100 118c-33 0-56 20-60 50h120c-4-30-27-50-60-50z" fill="#C7CEC5"/>
+</svg>

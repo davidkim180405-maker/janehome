@@ -615,3 +615,34 @@ a:focus-visible,button:focus-visible{
   .strip-btn:hover img,.shot-btn:hover img,.spot-btn:hover img{transform:none;}
   .lightbox-backdrop,.lb-figure{opacity:1!important;transform:none!important;}
 }
+
+/* ---------- 대표 소개 (프로필 자리) ---------- */
+.profile-slot-wrap{padding:0 0 8px;background:var(--bg);}
+.profile-slot{
+  display:flex;align-items:center;gap:20px;
+  padding:20px 0;
+  border-top:1px solid var(--line);
+  border-bottom:1px solid var(--line);
+}
+.profile-photo{flex:0 0 84px;}
+.profile-photo img{
+  width:84px;height:84px;border-radius:50%;object-fit:cover;display:block;
+  border:1px dashed var(--line);background:#EDEEE9;
+}
+.profile-text{margin:0;}
+.profile-role{
+  margin:0 0 6px;font-family:var(--serif);font-size:13px;font-weight:600;
+  letter-spacing:.02em;color:var(--ink);
+}
+.profile-line{
+  margin:0;font-size:13.5px;line-height:1.75;color:var(--muted);letter-spacing:-0.01em;
+}
+.profile-note{
+  margin:8px 0 0;font-size:11px;letter-spacing:.06em;color:var(--muted-soft);
+}
+@media (min-width:768px){
+  .profile-slot{gap:26px;padding:26px 0;}
+  .profile-photo{flex-basis:104px;}
+  .profile-photo img{width:104px;height:104px;}
+  .profile-line{font-size:14px;}
+}
