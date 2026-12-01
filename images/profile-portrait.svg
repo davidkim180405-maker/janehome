@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 1100" width="880" height="1100" role="img" aria-label="대표 이은영 프로필 사진이 들어갈 자리">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F2F2EE"/>
+      <stop offset="1" stop-color="#E7E8E2"/>
+    </linearGradient>
+  </defs>
+  <rect width="880" height="1100" fill="url(#bg)"/>
+  <g stroke="#D6D8CF" stroke-width="1" fill="none">
+    <rect x="24" y="24" width="832" height="1052" stroke-dasharray="6 8"/>
+  </g>
+  <g fill="#C6CCC3">
+    <circle cx="440" cy="452" r="132"/>
+    <path d="M440 604c-152 0-262 96-286 246h572c-24-150-134-246-286-246z"/>
+  </g>
+  <g fill="none" stroke="#A9B1A6" stroke-width="1.2" stroke-linecap="round">
+    <path d="M418 742c2.6 8.4 10 8.4 12.6 0"/>
+  </g>
+</svg>
