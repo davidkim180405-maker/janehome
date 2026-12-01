@@ -90,6 +90,15 @@ publish/janehome/       배포 폴더 — 소스에서 복사해 커밋·push
 4. 카카오톡 채널, 상담 가능 지역, 영업시간, 사업자 정보
 5. 협업 표기 — 글에 적힌 인테리어 디자인 업체(꾸밈바이, TW Living, YG팩토리, 에이스건축)를 사이트에 넣을지. 지금은 넣지 않았다.
 
+## 링크 미리보기(OG) · 짧은 주소
+
+- `images/og-thumbnail.jpg` — 카카오톡·SNS 링크 미리보기용 1200×630, JPEG q88, 약 25KB. 사이트 톤 그대로 오프화이트 바탕 + 차콜 헤어라인 프레임 + 커튼 주름 마크 + `JANE` + `제인홈 · 커튼 · 블라인드 · 베딩`, 하단에 히어로 문장.
+- 다시 만들 때: `LD_LIBRARY_PATH=/workspace/.cache/chromedeps13/usr/lib/x86_64-linux-gnu python3 verify/make-janehome-og.py` (로컬 설치된 Noto Serif/Sans CJK KR만 사용, Google Fonts 의존 없음).
+- `index.html`의 `og:image`·`og:url`·`twitter:image`는 **절대 URL**이어야 카톡이 이미지를 읽는다. `og:image:width/height` 1200/630, `twitter:card` `summary_large_image`.
+- `og:description`은 카톡 카드에서 두 줄에서 잘리므로 **49자 안팎**으로 유지한다.
+- 짧은 주소 **https://is.gd/janehome** → `https://davidkim180405-maker.github.io/janehome/`. is.gd는 목적지 변경이 불가능하니 사이트 주소를 바꿀 때는 새 짧은 주소를 만든다(인쇄물에 쓴 주소는 그대로 살아 있어야 함).
+- 미리보기 모양 확인: `python3 verify/janehome-kakao-preview.py` → `downloads/janehome-kakao-preview.png` (라이브 og 태그를 읽어 카톡 카드 형태로 그린 예시).
+
 ## 구현 메모
 
 - 라이트박스: 외부 라이브러리 없이 바닐라 JS. 사진을 누르면 확대, Esc 닫기, ←/→ 이동, 모바일 좌우 스와이프, 닫기·이전·다음 버튼, 배경 어둡게, `object-fit: contain`, 포커스 트랩과 `aria-modal`, 열기 전 포커스로 복귀. 사진 12장이 한 순서로 넘어간다.
