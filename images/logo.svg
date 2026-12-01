@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 152 40" width="152" height="40" role="img" aria-labelledby="janeLogoTitle">
+  <title id="janeLogoTitle">제인홈 — 커튼 · 블라인드 · 베딩</title>
+  <g fill="none" stroke="#1C1C1A" stroke-width="1.1" stroke-linecap="round">
+    <path d="M4.5 6c2.2 7.6-2.2 18.4 0 26"/>
+    <path d="M11 6c2.2 7.6-2.2 18.4 0 26" stroke="#5E6E60" opacity="0.55"/>
+    <path d="M17.5 6c2.2 7.6-2.2 18.4 0 26"/>
+  </g>
+  <text x="30" y="21.6" font-family="'Noto Serif KR',Georgia,'Times New Roman',serif" font-size="19" font-weight="400" letter-spacing="5" fill="#1C1C1A">JANE</text>
+  <text x="31" y="34" font-family="'Noto Sans KR',-apple-system,'Malgun Gothic',sans-serif" font-size="8.2" letter-spacing="0.3" fill="#1C1C1A" opacity="0.62">제인홈 · 커튼 · 블라인드 · 베딩</text>
+</svg>

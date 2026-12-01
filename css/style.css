@@ -79,18 +79,29 @@ section[id]{scroll-margin-top:calc(var(--header-h) + 20px);}
   display:flex;align-items:center;gap:10px;
   min-height:44px;padding:4px 0;
   text-decoration:none;
+  color:var(--ink);
 }
-.brand-mark{
-  width:24px;height:24px;border-radius:50%;
-  background:repeating-linear-gradient(100deg,#DCDCD3 0 2px,#F3F3EE 2px 5px);
-  border:1px solid var(--line-strong);
+.brand-logo{
+  display:block;height:38px;width:auto;
   flex:0 0 auto;
+  overflow:visible;
+  color:var(--ink);
 }
-.brand-text{display:flex;flex-direction:column;line-height:1.15;}
-.brand-text strong{
-  font-family:var(--serif);font-size:17px;font-weight:600;letter-spacing:.04em;
+.logo-word{
+  font-family:var(--serif);
+  font-size:19px;font-weight:400;
+  letter-spacing:5px;
+  fill:currentColor;
 }
-.brand-text small{font-size:10.5px;color:var(--muted);letter-spacing:.08em;}
+.logo-sub{
+  font-family:var(--sans);
+  font-size:8.2px;font-weight:400;
+  letter-spacing:.3px;
+  fill:currentColor;
+  opacity:.62;
+}
+.logo-pleat-accent{stroke:var(--accent);opacity:.55;}
+.brand-logo-foot{height:34px;}
 
 .nav{display:flex;align-items:center;gap:22px;}
 .nav a{
@@ -250,6 +261,8 @@ p{margin:0;}
 
 /* ---------- 원단 스트립 ---------- */
 .strip-head{margin-top:56px;}
+.strip-head-sub{margin-top:52px;}
+.strip-head-sub .strip-title{letter-spacing:-0.01em;}
 .strip-title{
   font-family:var(--serif);font-size:1.02rem;font-weight:600;letter-spacing:-0.02em;
 }
@@ -355,8 +368,9 @@ p{margin:0;}
 .spot-list span:last-child{
   font-size:11.5px;color:var(--muted-soft);letter-spacing:.04em;
 }
-.spotlight-visual{margin:0;}
-.spot-btn img{aspect-ratio:1/1;}
+.spotlight-visual{margin:0;display:grid;grid-template-columns:repeat(2,1fr);gap:14px 12px;align-items:start;}
+.spot-figure{margin:0;}
+.spot-btn img{aspect-ratio:4/5;}
 
 /* ---------- 진행 과정 ---------- */
 .steps{
@@ -432,8 +446,8 @@ p{margin:0;}
 }
 .footer-inner{display:grid;gap:24px;}
 .footer-brand{
-  font-family:var(--serif);font-size:16px;font-weight:600;
-  letter-spacing:.04em;margin-bottom:6px;
+  color:var(--ink);
+  margin-bottom:10px;
 }
 .footer-meta{color:var(--muted);font-size:12.5px;}
 .footer-insta{margin-top:12px;font-size:12.5px;}
