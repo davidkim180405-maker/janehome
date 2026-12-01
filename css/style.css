@@ -646,3 +646,14 @@ a:focus-visible,button:focus-visible{
   .profile-photo img{width:104px;height:104px;}
   .profile-line{font-size:14px;}
 }
+
+/* ---------- 첫 화면 소제목 ---------- */
+.hero-sub{
+  margin:16px 0 0;
+  font-size:13px;
+  letter-spacing:.02em;
+  color:var(--muted);
+}
+@media (min-width:768px){
+  .hero-sub{font-size:14px;}
+}
